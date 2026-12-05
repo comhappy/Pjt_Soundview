@@ -61,7 +61,7 @@
 <tr>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/조현우.png" height="130" alt="조현우"/>
+<img src="./assets/images/team/johyunwoo.png" height="130" alt="조현우"/>
 
 **조현우**  
 <sub>Team Lead / AI</sub>
@@ -76,7 +76,7 @@ ATST 효과음 분류 및 햅틱 데이터 생성 로직 연동
 </td>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/장가은.png" height="130" alt="장가은"/>
+<img src="./assets/images/team/janggaeun.png" height="130" alt="장가은"/>
 
 **장가은**  
 <sub>Backend</sub>
@@ -91,7 +91,7 @@ RabbitMQ 기반 영상 처리 요청/결과 수신 구조 연동
 </td>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/김태우.png" height="130" alt="김태우"/>
+<img src="./assets/images/team/kimtaewoo.png" height="130" alt="김태우"/>
 
 **김태우**  
 <sub>AI Research</sub>
@@ -109,7 +109,7 @@ AI 기능 설계 과정 문서화 및 실험 결과 정리
 <tr>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/이승엽.png" height="130" alt="이승엽"/>
+<img src="./assets/images/team/leeseungyeop.png" height="130" alt="이승엽"/>
 
 **이승엽**  
 <sub>Infra / Backend</sub>
@@ -124,7 +124,7 @@ IoT 기기 통신용 WebSocket Relay 서버 구축
 </td>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/조지호.png" height="130" alt="조지호"/>
+<img src="./assets/images/team/jojiho.png" height="130" alt="조지호"/>
 
 **조지호**  
 <sub>IoT / Haptic</sub>
@@ -139,7 +139,7 @@ AI 진동 모델의 주파수 밴드 기반 변환 로직 개선
 </td>
 <td align="center" width="33%" valign="top">
 
-<img src="./assets/images/team/최석원.png" height="130" alt="최석원"/>
+<img src="./assets/images/team/choiseokwon.png" height="130" alt="최석원"/>
 
 **최석원**  
 <sub>Frontend</sub>
@@ -170,10 +170,10 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/soundview_랜더링.gif" width="100%" alt="SoundView 렌더링"/>
+      <img src="./video_gif/soundview_rendering.gif" width="100%" alt="SoundView 렌더링"/>
     </td>
     <td align="center">
-      <img src="./video_gif/전환영상편집.gif" width="100%" alt="전환 영상 편집"/>
+      <img src="./video_gif/transition_edit.gif" width="100%" alt="전환 영상 편집"/>
     </td>
   </tr>
 </table>
@@ -189,10 +189,10 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/진동연결.gif" width="100%" alt="진동 디바이스 연결"/>
+      <img src="./video_gif/vibration_connect.gif" width="100%" alt="진동 디바이스 연결"/>
     </td>
     <td align="center">
-      <img src="./video_gif/영상조회_동물원_진동있는거.gif" width="100%" alt="햅틱 적용 영상 조회"/>
+      <img src="./video_gif/video_view_zoo_with_vibration.gif" width="100%" alt="햅틱 적용 영상 조회"/>
     </td>
   </tr>
 </table>
@@ -206,10 +206,10 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/영상조회_진동없는거.gif" width="100%" alt="진동 미적용 영상"/>
+      <img src="./video_gif/video_view_no_vibration.gif" width="100%" alt="진동 미적용 영상"/>
     </td>
     <td align="center">
-      <img src="./video_gif/영상조회_폭죽_진동있는거.gif" width="100%" alt="폭죽 진동 적용 영상"/>
+      <img src="./video_gif/video_view_fireworks_with_vibration.gif" width="100%" alt="폭죽 진동 적용 영상"/>
     </td>
   </tr>
 </table>
@@ -226,13 +226,13 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/폭죽진동.gif" width="100%" alt="폭죽 진동"/>
+      <img src="./video_gif/fireworks_vibration.gif" width="100%" alt="폭죽 진동"/>
     </td>
     <td align="center">
-      <img src="./video_gif/키보드진동.gif" width="100%" alt="키보드 진동"/>
+      <img src="./video_gif/keyboard_vibration.gif" width="100%" alt="키보드 진동"/>
     </td>
     <td align="center">
-      <img src="./video_gif/동물원진동.gif" width="100%" alt="동물원 진동"/>
+      <img src="./video_gif/zoo_vibration.gif" width="100%" alt="동물원 진동"/>
     </td>
   </tr>
 </table>
@@ -248,10 +248,10 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/앨범생성.gif" width="100%" alt="앨범 생성"/>
+      <img src="./video_gif/album_create.gif" width="100%" alt="앨범 생성"/>
     </td>
     <td align="center">
-      <img src="./video_gif/공유앨범_업로드.gif" width="100%" alt="공유 앨범 업로드"/>
+      <img src="./video_gif/shared_album_upload.gif" width="100%" alt="공유 앨범 업로드"/>
     </td>
   </tr>
 </table>
@@ -269,16 +269,16 @@ ESP32 WebSocket 클라이언트 및 진동 싱크 UI 개발
   </tr>
   <tr>
     <td align="center">
-      <img src="./video_gif/진동모듈외부.JPG" width="100%" alt="진동 모듈 외부"/>
+      <img src="./video_gif/vibration_module_outside.jpg" width="100%" alt="진동 모듈 외부"/>
     </td>
     <td align="center">
-      <img src="./video_gif/진동모듈부착.JPG" width="100%" alt="진동 모듈 부착"/>
+      <img src="./video_gif/vibration_module_attached.jpg" width="100%" alt="진동 모듈 부착"/>
     </td>
     <td align="center">
-      <img src="./video_gif/진동모듈뒷면.JPG" width="100%" alt="진동 모듈 뒷면"/>
+      <img src="./video_gif/vibration_module_back.jpg" width="100%" alt="진동 모듈 뒷면"/>
     </td>
     <td align="center">
-      <img src="./video_gif/진동모듈내부.JPG" width="100%" alt="진동 모듈 내부"/>
+      <img src="./video_gif/vibration_module_inside.jpg" width="100%" alt="진동 모듈 내부"/>
     </td>
   </tr>
 </table>
